@@ -1,0 +1,61 @@
+gender,age_range,city_store,customer_id
+Male,18-20,Dallas,1
+Male,21-25,Los Angeles,2
+Male,26-30,New York City,3
+Female,31-40,San Francisco,4
+Female,41-50,Boston,5
+Female,+50,Dallas,6
+Female,18-20,Los Angeles,7
+Male,21-25,New York City,8
+Male,26-30,San Francisco,9
+Male,31-40,Boston,10
+Female,41-50,Dallas,11
+Female,+50,Los Angeles,12
+Female,18-20,New York City,13
+Female,21-25,San Francisco,14
+Male,26-30,Boston,15
+Male,31-40,Dallas,16
+Male,41-50,Los Angeles,17
+Female,+50,New York City,18
+Female,18-20,San Francisco,19
+Female,21-25,Boston,20
+Female,26-30,Dallas,21
+Male,31-40,Los Angeles,22
+Male,41-50,Dallas,23
+Male,+50,Los Angeles,24
+Female,26-30,Boston,25
+Female,31-40,Dallas,26
+Male,+50,New York City,27
+Male,18-20,San Francisco,28
+Female,31-40,Los Angeles,29
+Female,41-50,New York City,30
+Male,+50,San Francisco,31
+Male,18-20,Boston,32
+Male,21-25,Dallas,33
+Female,26-30,Los Angeles,34
+Female,31-40,New York City,35
+Female,41-50,San Francisco,36
+Female,+50,Boston,37
+Female,18-20,Dallas,38
+Male,31-40,San Francisco,39
+Female,21-25,New York City,40
+Male,18-20,New York City,41
+Female,41-50,Los Angeles,42
+Male,21-25,Boston,43
+Female,+50,San Francisco,44
+Male,26-30,Los Angeles,45
+Female,21-25,Dallas,46
+Male,31-40,New York City,47
+Male,41-50,San Francisco,48
+Male,+50,Boston,49
+Female,21-25,Los Angeles,50
+Female,26-30,New York City,51
+Male,41-50,Boston,52
+Male,+50,Dallas,53
+Male,18-20,Los Angeles,54
+Female,26-30,San Francisco,55
+Female,31-40,Boston,56
+Male,21-25,San Francisco,57
+Male,26-30,Dallas,58
+Male,41-50,New York City,59
+Female,18-20,Boston,60

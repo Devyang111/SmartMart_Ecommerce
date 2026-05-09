@@ -1,0 +1,71 @@
+# SmartMart V2 — Progress Log
+## Period: 2025-04-27 to 2025-05-03
+
+---
+
+## Week 1 (2025-04-27 to 2025-04-28) — ETL & Warehouse
+
+### Goals Set
+- [x] Build Python ETL pipeline
+- [x] Load star schema tables
+- [x] Create warehouse views
+- [x] Write data quality checks
+- [x] Write test suite
+
+### Completed
+
+| Date | Task | Outcome |
+|------|------|---------|
+| 2025-04-27 | ETL pipeline design | extract → clean → enrich → load structure |
+| 2025-04-27 | enrich.py | 9 derived columns added successfully |
+| 2025-04-27 | load_warehouse.py | All 5 tables loaded to PostgreSQL |
+| 2025-04-27 | Star schema SQL | dimensions.sql + fact_sales.sql created |
+| 2025-04-27 | Data quality checks | 13 DQ rules in run_checks.py |
+| 2025-04-28 | ETL execution | 185,950 rows loaded successfully |
+| 2025-04-28 | Warehouse views | 9 semantic layer views created |
+| 2025-04-28 | Test suite | test_etl_pipeline.py + test_data_quality.py |
+
+### Blockers
+| Blocker | Resolution |
+|---------|-----------|
+| load_warehouse.py had no main block | Added if __name__ == "__main__" block |
+| Database SmartMart_Ecommerce not found | Changed dbname to shreyashnivagune |
+| ROUND function error in views SQL | Cast to ::NUMERIC before ROUND |
+
+### Hours Week 1: 11.0
+
+---
+
+## Week 2 (2025-04-29 to 2025-05-03) — Power BI Dashboard
+
+### Goals Set
+- [x] Connect Power BI to data
+- [x] Build Executive Overview page
+- [x] Build Sales Trends page
+- [x] Build Product Performance page
+- [x] Build Customer & City page
+
+### Completed
+
+| Date | Task | Outcome |
+|------|------|---------|
+| 2025-05-03 | Power BI data load | 5 tables loaded via CSV |
+| 2025-05-03 | Model relationships | 3 relationships set up |
+| 2025-05-03 | Executive Overview | 5 visuals complete |
+| 2025-05-03 | Sales Trends | 4 visuals complete |
+| 2025-05-03 | Product Performance | 4 visuals complete |
+| 2025-05-03 | Customer & City | 6 visuals complete |
+
+### Key Dashboard Insights Visible
+- Total Revenue: $263.66M
+- Female customers: 56.94% of revenue
+- Laptop category: 35% revenue share
+- December 2019: peak month
+- Dallas: top city
+
+### Hours Week 2: 7.0
+
+---
+
+## Total V2 Hours: 18.0
+## V2 Status: ✅ COMPLETE
